@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "dependencies": {
     "soap": "^0.36.0",
-    "@grpc/grpc-js": "^1.13.6",
+    "@grpc/grpc-js": "^1.13.7",
     "@grpc/proto-loader": "*"
   }
 }
